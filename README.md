@@ -8,13 +8,15 @@ Before moving into analytics, I studied human cognition using behavioural data a
 
 ## Python projects
 
+[Browse all five Python projects](https://github.com/EkaterinaStan/python-projects), including notebooks and project files.
+
 | Project | What I explored |
 | --- | --- |
-| [Subscription pricing experiment](https://github.com/EkaterinaStan/A-B-dating-app) | Did changing the price of a dating app’s premium subscription pay off? |
-| [Delivery recommendations experiment](https://github.com/EkaterinaStan/a-b_test_delivery) | How did a new recommendation system affect ordering behaviour in a grocery delivery app? |
-| [Online store performance](https://github.com/EkaterinaStan/e-commerce_analysis) | Which customer cohorts returned to shop, and how did purchasing patterns vary across segments? |
-| [Customer segmentation](https://github.com/EkaterinaStan/RFM_analysis) | A Python function groups customers by how recently they purchased, how often they bought and how much they spent. |
-| [Iris classification](https://github.com/EkaterinaStan/Classification_models) | How accurately do logistic regression, naïve Bayes and random forests identify iris species from flower measurements? |
+| [Subscription pricing experiment](https://github.com/EkaterinaStan/python-projects/tree/main/A-B-dating-app) | Did changing the price of a dating app’s premium subscription pay off? |
+| [Delivery recommendations experiment](https://github.com/EkaterinaStan/python-projects/tree/main/a-b_test_delivery) | How did a new recommendation system affect ordering behaviour in a grocery delivery app? |
+| [Online store performance](https://github.com/EkaterinaStan/python-projects/tree/main/e-commerce_analysis) | Which customer cohorts returned to shop, and how did purchasing patterns vary across segments? |
+| [Customer segmentation](https://github.com/EkaterinaStan/python-projects/tree/main/RFM_analysis) | A Python function groups customers by how recently they purchased, how often they bought and how much they spent. |
+| [Iris classification](https://github.com/EkaterinaStan/python-projects/tree/main/Classification_models) | How accurately do logistic regression, naïve Bayes and random forests identify iris species from flower measurements? |
 
 ## Tools
 
