@@ -4,10 +4,11 @@ I’m a data analyst based in Auckland, New Zealand, currently studying healthca
 
 ## Python projects
 
-[Browse all five Python projects](https://github.com/EkaterinaStan/python-projects), including notebooks and project files.
+[Browse all Python projects](https://github.com/EkaterinaStan/python-projects), including notebooks and project files.
 
 | Project | What I explored |
 | --- | --- |
+| [Fintech retention analysis](https://github.com/EkaterinaStan/python-projects/tree/main/retention-analysis) | Which early behaviours predict retention across three simulated user segments? |
 | [Subscription pricing experiment](https://github.com/EkaterinaStan/python-projects/tree/main/A-B-dating-app) | Did changing the price of a dating app’s premium subscription pay off? |
 | [Delivery recommendations experiment](https://github.com/EkaterinaStan/python-projects/tree/main/a-b_test_delivery) | How did a new recommendation system affect ordering behaviour in a grocery delivery app? |
 | [Online store performance](https://github.com/EkaterinaStan/python-projects/tree/main/e-commerce_analysis) | Which customer cohorts returned to shop, and how did purchasing patterns vary across segments? |
