@@ -1,10 +1,6 @@
 # Ekaterina Stankova
 
-I'm a data analyst based in Auckland, New Zealand, studying for a master’s in healthcare informatics at Yoobee Colleges.
-
-I spent two years analysing customer support for fintech and IT companies. One project started with a simple question: how long did clients wait for help? I helped move requests from Slack into Jira, built the reporting datasets in BigQuery and tracked response times in Tableau. After the rollout, average processing time fell from about 48 hours to 3 hours.
-
-Before moving into analytics, I studied human cognition using behavioural data and EEG recordings. I hold a doctorate in physiology. Today I'm interested in how health services can use data to understand where people encounter delays and improve the way care is delivered.
+I’m a data analyst based in Auckland, New Zealand, currently studying healthcare informatics.
 
 ## Python projects
 
